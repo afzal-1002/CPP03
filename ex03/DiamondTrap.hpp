@@ -22,6 +22,9 @@ public:
     DiamondTrap& operator=(const DiamondTrap& other);
     ~DiamondTrap();
 
+    const std::string& getDiamondName() const;
+    void setDiamondName(const std::string& value);
+
     void attack(const std::string& target);
     void whoAmI(void);
 };

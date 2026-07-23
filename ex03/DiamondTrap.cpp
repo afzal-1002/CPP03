@@ -10,8 +10,7 @@
 
 #include "DiamondTrap.hpp"
 
-DiamondTrap::DiamondTrap(const std::string& value)
-    : ClapTrap(value + "_clap_name"), FragTrap(value), ScavTrap(value), name(value)
+DiamondTrap::DiamondTrap(const std::string& value): ClapTrap(value + "_clap_name"), FragTrap(value), ScavTrap(value), name(value)
 {
     hitPoints = 100;
     energyPoints = 50;
@@ -19,8 +18,7 @@ DiamondTrap::DiamondTrap(const std::string& value)
     std::cout << "DiamondTrap " << name << " constructor called." << std::endl;
 }
 
-DiamondTrap::DiamondTrap(const DiamondTrap& other)
-    : ClapTrap(other), FragTrap(other), ScavTrap(other), name(other.name)
+DiamondTrap::DiamondTrap(const DiamondTrap& other): ClapTrap(other), FragTrap(other), ScavTrap(other), name(other.name)
 {
     std::cout << "DiamondTrap " << name << " copy constructor called." << std::endl;
 }
@@ -41,12 +39,25 @@ DiamondTrap::~DiamondTrap()
     std::cout << "DiamondTrap " << name << " destructor called." << std::endl;
 }
 
+const std::string& DiamondTrap::getDiamondName() const
+{
+    return name;
+}
+
+void DiamondTrap::setDiamondName(const std::string& value)
+{
+    name = value;
+}
+
 void DiamondTrap::attack(const std::string& target)
 {
     ScavTrap::attack(target);
 }
 
-void DiamondTrap::whoAmI(void)
+void DiamondTrap::whoAmI()
 {
-    std::cout << "DiamondTrap name: " << name << ", ClapTrap name: " << ClapTrap::name << std::endl;
+    std::cout
+        << "DiamondTrap name: " << name
+        << ", ClapTrap name: " << ClapTrap::name
+        << std::endl;
 }

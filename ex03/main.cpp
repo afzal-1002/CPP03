@@ -15,6 +15,11 @@ int main()
     {
         DiamondTrap diamond("Diomand Class");
 
+        std::cout << diamond.getName() << " has " << diamond.getHitPoints()
+            << " hit points, " << diamond.getEnergyPoints()
+            << " energy points and " << diamond.getAttackDamage()
+            << " attack damage." << std::endl;
+
         diamond.whoAmI();
         diamond.attack("training dummy");
         diamond.guardGate();
