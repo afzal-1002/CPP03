@@ -6,7 +6,7 @@
 /*   By: mafzal < mafzal@student.42warsaw.pl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/22 10:30:00 by mafzal            #+#    #+#             */
-/*   Updated: 2026/07/22 10:23:46 by mafzal           ###   ########.fr       */
+/*   Updated: 2026/07/23 13:22:18 by mafzal           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,12 @@
 int main()
 {
     {
-        FragTrap frag("FR4G-TP");
+        FragTrap frag("C3CS4");
+        
+        std::cout << frag.getName() << " has " << frag.getHitPoints()
+            << " hit points, " << frag.getEnergyPoints()
+            << " energy points and " << frag.getAttackDamage()
+            << " attack damage." << std::endl;
 
         frag.highFivesGuys();
         frag.attack("training dummy");

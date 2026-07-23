@@ -6,20 +6,18 @@
 /*   By: mafzal < mafzal@student.42warsaw.pl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/22 10:01:21 by mafzal            #+#    #+#             */
-/*   Updated: 2026/07/22 10:24:55 by mafzal           ###   ########.fr       */
+/*   Updated: 2026/07/23 12:27:01 by mafzal           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ClapTrap.hpp"
 
-ClapTrap::ClapTrap(const std::string& name)
-    : name(name), hitPoints(10), energyPoints(10), attackDamage(0)
+ClapTrap::ClapTrap(const std::string& name): name(name), hitPoints(10), energyPoints(10), attackDamage(0)
 {
     std::cout << "ClapTrap " << this->name << " constructor called." << std::endl;
 }
 
-ClapTrap::ClapTrap(const ClapTrap& other)
-    : name(other.name), hitPoints(other.hitPoints), energyPoints(other.energyPoints), attackDamage(other.attackDamage)
+ClapTrap::ClapTrap(const ClapTrap& other): name(other.name), hitPoints(other.hitPoints), energyPoints(other.energyPoints), attackDamage(other.attackDamage)
 {
     std::cout << "ClapTrap " << this->name << " copy constructor called." << std::endl;
 }

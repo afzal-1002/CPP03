@@ -6,7 +6,7 @@
 /*   By: mafzal < mafzal@student.42warsaw.pl>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/22 10:40:00 by mafzal            #+#    #+#             */
-/*   Updated: 2026/07/22 10:24:55 by mafzal           ###   ########.fr       */
+/*   Updated: 2026/07/23 13:14:33 by mafzal           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,16 +15,26 @@
 int main()
 {
     {
-        ScavTrap scav("SC4V-TP");
+        ScavTrap scav("C3CS4");
+
+        std::cout << scav.getName() << " has " << scav.getHitPoints()
+            << " hit points, " << scav.getEnergyPoints()
+            << " energy points and " << scav.getAttackDamage()
+            << " attack damage." << std::endl;
 
         scav.attack("broken drone");
         scav.guardGate();
         scav.takeDamage(25);
         scav.beRepaired(15);
 
-        ScavTrap copy(scav);
-        copy.guardGate();
-        copy = scav;
+        ScavTrap copyScav(scav);
+        copyScav.guardGate();
+        copyScav = scav;
+
+                std::cout << copyScav.getName() << " has " << copyScav.getHitPoints()
+            << " hit points, " << copyScav.getEnergyPoints()
+            << " energy points and " << copyScav.getAttackDamage()
+            << " attack damage." << std::endl;
     }
 
     return 0;
